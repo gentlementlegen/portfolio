@@ -55,7 +55,7 @@
     "@formatjs/intl-localematcher": "0.10.4",
     "@graphql-codegen/cli": "8.0.0",
     "@graphql-codegen/client-preset": "7.0.1",
-    "@playwright/test": "1.65.2",
+    "@playwright/test": "1.66.0",
     "@types/apollo-upload-client": "20.0.0",
     "@types/negotiator": "0.6.5",
     "@types/node": "26.6.12",
