@@ -20,7 +20,7 @@
         "apollo-upload-client": "20.0.0",
         "clsx": "2.1.1",
         "graphql": "17.1.0",
-        "i18next": "27.2.12",
+        "i18next": "27.2.13",
         "i18next-resources-to-backend": "1.3.1",
         "motion": "15.0.2",
         "next": "16.5.1",
@@ -1607,7 +1607,7 @@
 
     "husky": ["husky@9.1.7", "", { "bin": { "husky": "bin.js" } }, "sha512-5gs5ytaNjBrh5Ow3zrvdUUY+0VxIuWVL4i9irt6friV+BqdCfmV11CQTWMiBYWHbXhco+J1kHfTOUkePhCDvMA=="],
 
-    "i18next": ["i18next@27.2.12", "", { "peerDependencies": { "typescript": "^5 || ^6 || ^7" }, "optionalPeers": ["typescript"] }, "sha512-4jpNA4vesbGXIvhT4Y6DjdjhrqLFGIzFdFbg5KiOtkFk33dHRcllrfb5bJHLSK2ZSOFIhfqAYZtBZJ2MaEQrnw=="],
+    "i18next": ["i18next@27.2.13", "", { "peerDependencies": { "typescript": "^5 || ^6 || ^7" }, "optionalPeers": ["typescript"] }, "sha512-0B1hvWlkZiKAv42gbpafbzV/q6UIUv4p4ZuQgUOjNa66DvZRVzizA47gXTzA+dgJaUDAnX0YF2oUpC1P0QwSgw=="],
 
     "i18next-resources-to-backend": ["i18next-resources-to-backend@1.3.1", "", { "dependencies": { "@babel/runtime": "^7.23.2" } }, "sha512-ocVgGegvLm/r7+mM7b04bMxJPo4ZM6qIDotAScWT5vAGuQrD6L2H2zTUTwNdTQZxM8tOw+DO/yEWfg8GLegoQQ=="],
 
